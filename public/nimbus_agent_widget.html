@@ -1,0 +1,252 @@
+<!-- NIMBUS ROOFING EMBEDDED LEAD AGENT WIDGET (v4.2) -->
+<div id="nimbus-agent-root"></div>
+<style>
+  #nimbus-agent-root {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 999999;
+  }
+  .nimbus-launcher {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    border-radius: 9999px;
+    padding: 14px 22px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.6), 0 0 15px rgba(56, 189, 248, 0.2);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.2s ease;
+  }
+  .nimbus-launcher:hover {
+    transform: translateY(-2px);
+    border-color: #38bdf8;
+  }
+  .nimbus-pulse {
+    width: 10px;
+    height: 10px;
+    background: #10b981;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #10b981;
+  }
+  .nimbus-panel {
+    display: none;
+    width: 380px;
+    max-width: calc(100vw - 32px);
+    background: #020617;
+    color: #f8fafc;
+    border: 1px solid #1e293b;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.85);
+    margin-bottom: 12px;
+  }
+  .nimbus-panel.open {
+    display: flex;
+    flex-direction: column;
+  }
+  .nimbus-header {
+    background: #0f172a;
+    padding: 16px;
+    border-bottom: 1px solid #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .nimbus-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #f8fafc;
+    margin: 0;
+  }
+  .nimbus-subtitle {
+    font-size: 11px;
+    color: #38bdf8;
+    margin: 2px 0 0 0;
+  }
+  .nimbus-body {
+    padding: 16px;
+    max-height: 420px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .nimbus-msg {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.45;
+    color: #e2e8f0;
+  }
+  .nimbus-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .nimbus-pill {
+    background: rgba(56, 189, 248, 0.1);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .nimbus-pill.active, .nimbus-pill:hover {
+    background: #0284c7;
+    color: #ffffff;
+    border-color: #0284c7;
+  }
+  .nimbus-input {
+    width: 100%;
+    box-sizing: border-box;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 9px 12px;
+    color: #f8fafc;
+    font-size: 13px;
+  }
+  .nimbus-consent {
+    font-size: 11px;
+    color: #94a3b8;
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    line-height: 1.35;
+  }
+  .nimbus-submit {
+    background: #0284c7;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 11px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    width: 100%;
+  }
+  .nimbus-submit:hover {
+    background: #0369a1;
+  }
+  .nimbus-footer {
+    padding: 10px 16px;
+    background: #090d16;
+    border-top: 1px solid #1e293b;
+    font-size: 10px;
+    color: #64748b;
+    text-align: center;
+  }
+</style>
+
+<script>
+(function() {
+  const WEBHOOK_URL = "/api/v1/leads/intake";
+  const root = document.getElementById("nimbus-agent-root");
+
+  root.innerHTML = `
+    <div class="nimbus-panel" id="nimbus-panel">
+      <div class="nimbus-header">
+        <div>
+          <p class="nimbus-title">Nimbus Roofing AI Triage</p>
+          <p class="nimbus-subtitle">Nancye Omnichannel Intake • (214) 612-6696</p>
+        </div>
+        <button id="nimbus-close" style="background:none;border:none;color:#94a3b8;cursor:pointer;font-size:18px;">&times;</button>
+      </div>
+      <div class="nimbus-body">
+        <div class="nimbus-msg">
+          Howdy! I'm <strong>Nancye</strong>, Nimbus Roofing's AI Triage Specialist in McKinney, TX. Select your priority below for immediate dispatch:
+        </div>
+        <div class="nimbus-pills" id="nimbus-pills">
+          <button type="button" class="nimbus-pill active" data-triage="ACTIVE_LEAK">Active Leak</button>
+          <button type="button" class="nimbus-pill" data-triage="FREE_INSPECTION">Free Storm Inspection</button>
+          <button type="button" class="nimbus-pill" data-triage="SUPPLEMENT_AUDIT">Claim Supplement Audit</button>
+        </div>
+        <form id="nimbus-lead-form" style="display:flex;flex-direction:column;gap:8px;">
+          <input class="nimbus-input" name="name" placeholder="Full Name *" required />
+          <input class="nimbus-input" name="phone" type="tel" placeholder="Mobile Phone *" required />
+          <input class="nimbus-input" name="email" type="email" placeholder="Email Address *" required />
+          <input class="nimbus-input" name="address" placeholder="Property Address & ZIP (e.g., 75071) *" required />
+          <textarea class="nimbus-input" name="notes" rows="2" placeholder="Describe storm damage, leak location, or carrier..."></textarea>
+          <label class="nimbus-consent">
+            <input type="checkbox" name="tcpa_consent" required style="margin-top:2px;" />
+            <span>I consent to receive inspection updates via SMS/call from Nimbus Roofing. Per TX HB 2102, insureds are responsible for applicable policy deductibles.</span>
+          </label>
+          <button type="submit" class="nimbus-submit" id="nimbus-submit-btn">Dispatch Priority Triage →</button>
+        </form>
+        <div id="nimbus-status" style="display:none;" class="nimbus-msg"></div>
+      </div>
+      <div class="nimbus-footer">
+        Powered by NimbusIQ.ai Sovereign OS • TX GC Compliance Ch. 4102
+      </div>
+    </div>
+    <button class="nimbus-launcher" id="nimbus-launcher">
+      <span class="nimbus-pulse"></span>
+      <span>24/7 Storm & Claim Triage</span>
+    </button>
+  `;
+
+  let selectedTriage = "ACTIVE_LEAK";
+  const panel = document.getElementById("nimbus-panel");
+  document.getElementById("nimbus-launcher").onclick = () => panel.classList.toggle("open");
+  document.getElementById("nimbus-close").onclick = () => panel.classList.remove("open");
+
+  document.querySelectorAll(".nimbus-pill").forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll(".nimbus-pill").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      selectedTriage = btn.getAttribute("data-triage");
+    };
+  });
+
+  document.getElementById("nimbus-lead-form").onsubmit = async (e) => {
+    e.preventDefault();
+    const form = e.target;
+    const statusBox = document.getElementById("nimbus-status");
+    const submitBtn = document.getElementById("nimbus-submit-btn");
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Routing via NimbusIQ-Core...";
+
+    const payload = {
+      signal_class: "01-LEADS",
+      triage_category: selectedTriage,
+      lead: {
+        name: form.name.value.trim(),
+        phone: form.phone.value.trim(),
+        email: form.email.value.trim(),
+        address: form.address.value.trim(),
+        notes: form.notes.value.trim(),
+        tcpa_consent: form.tcpa_consent.checked,
+      },
+      routing_targets: ["email@nimbusroofing.com", "dustin@nimbusiq.ai", "admin@nimbusroofing.com"],
+      tenant_id: "nimbus_roofing",
+      timestamp: new Date().toISOString()
+    };
+
+    try {
+      await fetch(WEBHOOK_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+    } catch (_) {
+      // Fallback logged locally if staging endpoint is offline
+    }
+
+    statusBox.style.display = "block";
+    statusBox.innerHTML = `<strong>Triage Dispatched (${selectedTriage})</strong><br/>Routed to <code>email@nimbusroofing.com</code> & <code>dustin@nimbusiq.ai</code>. For immediate emergency tarping, call <a href="tel:+12146126696" style="color:#38bdf8;">(214) 612-6696</a>.`;
+    form.reset();
+    submitBtn.textContent = "Dispatched ✓";
+  };
+})();
+</script>

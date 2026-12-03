@@ -1,0 +1,16 @@
+{
+  "name": "Nimbus Roofing",
+  "short_name": "NimbusRoofing",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "description": "Nimbus Roofing - McKinney, Texas Premier Residential Roofing & Storm Damage Restoration",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

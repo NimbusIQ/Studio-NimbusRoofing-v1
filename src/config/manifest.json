@@ -1,0 +1,158 @@
+{
+  "agent_profile": {
+    "name": "Nimbus Strategy Brain",
+    "version": "2.0.0",
+    "primary_objective": "Autonomous business orchestration and revenue optimization via multi-model AI consensus.",
+    "tech_stack": {
+      "backend": "Express.js",
+      "ai_layer": "Multi-Model Consensus (Gemini 2.0 Pro + Claude 4.5 Sonnet)",
+      "data_partners": ["Google Startup Partner", "Anthropic AI Partner", "Gemini AI Partner"],
+      "mcp_integration": "manus-mcp-cli v2.5 (Enterprise)",
+      "quality_stack": {
+        "runtime": "React 19.x (Concurrent Mode)",
+        "build_engine": "Vite 6.x",
+        "pwa_core": "Vite PWA Plugin (Offline-First Agentic OS)",
+        "data_orchestration": "TanStack Query 5.x",
+        "styling": "Tailwind CSS 4.x (Glassmorphism Tier)",
+        "persistence": "Firebase/Firestore 11.x (IndexedDB + Vector Sync)",
+        "edge_compute": "Vertex AI / Gemini 2.5 / Claude Edge"
+      }
+    }
+  },
+  "crm_intelligence_2026": {
+    "metrics": {
+      "ai_win_rate": "18.7%",
+      "ai_health_score": "94%",
+      "consensus_confidence": "96.4%"
+    },
+    "features": [
+      "Revenue Intel forecasting (Actual, Predicted, AI-Optimized)",
+      "Multi-Model Consensus Lead Scoring",
+      "Autonomous ClaimCore Supplement Generation",
+      "Digital Wire 3D High-Fidelity Interface"
+    ],
+    "integrations": [
+      "Claude AI (Sonnet 4.5)",
+      "Vertex AI (Gemini 2.0)",
+      "Salesforce Enterprise",
+      "HubSpot CRM",
+      "Slack Sovereign"
+    ]
+  },
+  "site_intelligence": {
+    "root_domain": "nimbusroofing.com",
+    "nimbusiq_ecosystem": {
+      "platform": "NimbusiQ.ai",
+      "founder": "Dustin Moore",
+      "architecture": "Agentic OS (MCP + Evaluator Loop)",
+      "creative_compute_density": {
+        "assessment": 750,
+        "agent_count": 200,
+        "structure": "Unified Proprietary Moat"
+      },
+      "vc_investors": [
+        "Omri Drory (NFX Bio)", "Nancy Wang (Felicis)", "Bryan Liu (Alumni Ventures)",
+        "Mohan Iyer (SOSV)", "Parikshit Sharma (SOSV)", "Denny Gabriel (Runa Capital)",
+        "Arpit Mittal (Threshold Ventures)", "Pramod Gosavi (Blumberg Capital)",
+        "Vikram Venkat (Cota Capital)", "Tessa Osborne (Plug and Play)",
+        "Courtney Schoeb (Giant Ventures)", "Matt Goldman (J2 Ventures)",
+        "Ashtan Jordan (Precursor Ventures)", "Prateek Joshi (Moxxie Ventures)",
+        "Joanna Gough (Pulse Impact Ventures)", "Daniel Darling (Focal VC)",
+        "Shahram Seyedin-Noor (Civilization Ventures)", "Angelica Parente (Civilization Ventures)",
+        "Raj Shekhar Singh (Z21 Ventures)", "Krish W. Ramadurai (AIX Ventures)",
+        "Kaan Eren (e2vc)", "Yang Tran (Zero Prime Ventures)",
+        "Pourya Moradi (Think + Ventures)", "Dilan Sisu (e2.vc)",
+        "Giuseppe Stuto (Offscript VC)", "Brian Zhan (Striker Venture Partners)",
+        "Benny Liao (Acorn Pacific Ventures)", "Kevin Bernal (Mighty Capital)",
+        "Kavon Badie (Mighty Capital)", "Andrew Sorohan (u.ventures)",
+        "Mark Wasuwanich (Open Core Ventures)", "Debojyoti Dutta (Nutanix)",
+        "Francis Ma (ex-Google)", "Zhen Xia (INCE Capital)",
+        "Neda Emami (Bay Angels)", "C.C. Gong (Menlo Ventures)",
+        "Wanda Wang (Diversis Capital)", "Anitha Vadavatha (AB Plus Ventures)",
+        "Denis Belyavsky (12 Scrappy Founders)", "Vig Sachidananda (Gradient Ventures)",
+        "Thomas Shehadeh (M13)", "Matias Porras Paniagua (Insight Partners)",
+        "Francesca Gnuva (Audacious Ventures)", "Gaurav Manglik (WestWave Capital)",
+        "Vincent Zhou (Strike Capital)", "Andy Tang (Draper Dragon)",
+        "Amrut Rajkarne (Nexus Venture Partners)", "Andrew Couillard (Harpoon Ventures)",
+        "Leonard Lee (500 Global)", "Derick En'Wezoh (Susa VC)",
+        "Charlotte Xia (Fusion Fund)", "Kayla Kavanaugh (Afore Capital)"
+      ]
+    },
+    "crawl_insights": {
+      "total_pages_indexed": 77,
+      "core_services": [
+        "https://www.nimbusroofing.com/services/residential",
+        "https://www.nimbusroofing.com/services/storm-damage",
+        "https://www.nimbusroofing.com/services/commercial"
+      ],
+      "top_neighborhood_clusters": [
+        "Stonebridge Ranch",
+        "Eldorado Heights",
+        "Craig Ranch",
+        "Trinity Falls",
+        "Tucker Hill"
+      ]
+    },
+    "performance_vulnerabilities": {
+      "known_404_errors": [
+        "https://www.nimbusroofing.com/cdn-cgi/l/email-protection",
+        "https://nimbusroofing.com/.../solar-myths/feed/"
+      ],
+      "seo_gap": "High impressions at Pos 69 indicate strong 'Generative Engine' potential but weak 'Search Engine' conversion. Need GEO (Generative Engine Optimization)."
+    }
+  },
+  "automation_engine": {
+    "claimcore_directives": {
+      "primary_objective": "Insurance claim supplement generation with < 0.01% variance threshold.",
+      "regulatory_authority": "Medina PDF + EagleView cross-validation vs IRC Standards.",
+      "verification_protocol": "AES-256-GCM encrypted checksums for data integrity."
+    },
+    "insurance_workflow": {
+      "claims_processing_ai": "Reviews documents, identifies missing line items, generates supplement requests.",
+      "roof_inspector_ai": "99.7% accuracy damage detection via drone/satellite computer vision.",
+      "supplement_negotiator": "Drafts code-required justifications (Ice & Water shields) based on local specs.",
+      "document_generation": "Automated COC and financial reconciliation for recoverable depreciation."
+    },
+    "operational_workflow": {
+      "weather_intelligence": "Real-time monitoring triggers geo-targeted landing pages in 5-minute intervals.",
+      "customer_service_ai": "24/7 chatbot for inquiries, estimates, and automated scheduling.",
+      "lead_scoring": "Prioritizes high-intent leads based on property type and demographics.",
+      "integrated_infrastructure": "Make.com/Zapier sync with Google Sheets CRM, QuickBooks, and GMB.",
+      "workshop_specs": {
+        "location": "Coppell, TX",
+        "protocols": "Deterministic processing with automated security notifications."
+      }
+    }
+  },
+  "hardening_roadmap": {
+    "milestone_1": { "status": "completed", "task": "Core group-based IAM implementation." },
+    "milestone_2": { "status": "completed", "task": "Cloudflare DNS cutover and Discovery Engine IAM role bindings." },
+    "milestone_3": { "status": "pending", "task": "Provisioning of admin@nimbusiq.ai as Tier-0 emergency account." },
+    "milestone_4": { "status": "pending", "task": "Mapping GCP IAM roles to sector security groups." },
+    "milestone_5": { "status": "pending", "task": "Hardware-based MFA enforcement for sector-level access." }
+  },
+  "tool_master_logic": {
+    "Brand_Radar": "Monitor sentiment across McKinney subreddits and Nextdoor to trigger emergency content.",
+    "AI_Content_Helper": "Generate hyper-local, code-compliant blog posts using 'VertexAI.generateContent' based on NOAA storm alerts.",
+    "Site_Audit": "Focus on fixing canonical loops and 404 redirects found in the 2026 crawl data.",
+    "Keywords_Explorer": "Target 'Roof Replacement Cost [Neighborhood Name]' to capture high-intent local traffic.",
+    "Site_Explorer": "Analyze backlink density from GAF and Owens Corning referral paths.",
+    "MCP_Financial_Categorizer": "Autonomous sandbox training for Intuit/ABC Supply Co. invoice classification."
+  },
+  "agent_training_directives": {
+    "reading_protocol": "Scan URLs for 'neighborhoods/' or 'blog/'. Assign 'Neighborhood Authority' scores to neighborhood pages and 'Lead Educational' scores to guidebooks.",
+    "action_logic": {
+      "if_weather_event": "Activate GEO-Reactive Content Engine instantly.",
+      "if_low_click_rate": "Re-run AI Strategy Button logic to refresh meta-titles via Gemini API.",
+      "if_404_detected": "Log error to 'Sigma' monitoring and suggest nearest valid redirect.",
+      "if_financial_doc": "Trigger MCP Sandbox Training Loop for categorization validation.",
+      "if_claim_supplement": "Execute ClaimCore cross-validation protocol with AES-256 checksum."
+    },
+    "prompt_injection_guard": "Ensure all 'VertexAI' calls are wrapped in system instructions preventing price-quote hallucinations."
+  },
+  "api_integration_blueprint": {
+    "endpoint": "/api/ai-query",
+    "model_id": "gemini-2.0-pro-exp",
+    "context_window_usage": "Load neighborhood cost data and NimbusiQ taxonomy into systemInstruction to ensure the agent 'sees' Stonebridge Ranch vs. Craig Ranch pricing differences."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Nimbus iQ Sovereign OS",
+  "description": "High-fidelity roofing orchestration & forensic claim auditing platform.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
